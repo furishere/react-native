@@ -2,13 +2,13 @@
 import { View, Text, StyleSheet, FlatList } from 'react-native'
 import { StatusBar } from 'expo-status-bar'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import Colors from '../../constants/Color'
-import { FilterOptions, TASKS } from '../../constants/task'
-import Header from '../../components/Header'
-import DateSelector from '../../components/DateSelector'
-import FilterTabs from '../../components/FilterTabs'
+import Colors from '../../../constants/Color'
+import { FilterOptions, TASKS } from '../../../constants/task'
+import Header from '../../../components/Header'
+import DateSelector from '../../../components/DateSelector'
+import FilterTabs from '../../../components/FilterTabs'
 import { useState } from 'react'
-import TaskCard from '../../components/TaskCard'
+import TaskCard from '../../../components/TaskCard'
 
 const Index = () => {
   const insets = useSafeAreaInsets()
